@@ -1,3 +1,5 @@
+![Banner do Thurzin](banner-thurzin.jpg)
+
 <div align="center">
 
 # Opa, eu sou o Thurzin 👋
