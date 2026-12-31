@@ -36,3 +36,5 @@ Gosto de transformar ideias em projetos de tecnologia. Por aqui você encontra e
 **Apollo Link** · Criando e aprendendo, um projeto por vez ✨
 
 </div>
+
+![Banner do Thurzin]()
