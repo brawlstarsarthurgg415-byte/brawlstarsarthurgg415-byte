@@ -37,4 +37,4 @@ Gosto de transformar ideias em projetos de tecnologia. Por aqui você encontra e
 
 </div>
 
-![Banner do Thurzin]()
+![Banner do Thurzin](foto_do_video-1.jpg)
